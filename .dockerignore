@@ -1,0 +1,14 @@
+﻿.git
+.dvc/config.local
+.dvc/cache
+.dvc/tmp
+.venv
+venv
+__pycache__
+*.pyc
+reports
+b2.env
+data/*
+!data/*.dvc
+models/*
+!models/production_model.pkl
