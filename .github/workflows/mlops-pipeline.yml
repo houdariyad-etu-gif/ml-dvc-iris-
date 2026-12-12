@@ -38,7 +38,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: DVC pull (données et modèles depuis B2)
-        run: dvc pull -v
+        run: dvc pull --force -v
 
       - name: Reproduce DVC pipeline
         run: dvc repro
