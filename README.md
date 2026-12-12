@@ -1,4 +1,4 @@
-# Pipeline MLOps Iris — DVC, Backblaze B2, CML & GHCR
+# Pipeline MLOps Iris : DVC, Backblaze B2, CML & GHCR
 
 Ce projet implémente un pipeline Machine Learning reproductible et automatisé sur le jeu de données **Iris**, combinant le versionnement des données et modèles avec **DVC**, le stockage distant sur **Backblaze B2**, l'intégration continue et le reporting automatique via **GitHub Actions + CML**, ainsi que le déploiement conteneurisé sur **GitHub Container Registry (GHCR)**.
 
