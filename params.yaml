@@ -1,6 +1,13 @@
 ﻿train:
+<<<<<<< HEAD
   max_depth: 4
   n_estimators: 100
   random_state: 42
 
+
+=======
+  max_depth: 4
+  n_estimators: 100
+  random_state: 42
+>>>>>>> main
 
