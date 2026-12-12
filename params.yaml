@@ -1,0 +1,4 @@
+﻿train:
+  max_depth: 5
+  n_estimators: 100
+  random_state: 42
