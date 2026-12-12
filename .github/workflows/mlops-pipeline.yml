@@ -105,6 +105,7 @@ jobs:
 
       - name: Build et push de l'image de production
         run: |
-          IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}/iris-production:latest"
+          OWNER="${GITHUB_REPOSITORY%%/*}"
+          IMAGE="ghcr.io/${OWNER,,}/iris-production:latest"
           docker build -t "$IMAGE" .
           docker push "$IMAGE"
